@@ -26,14 +26,14 @@ Dessa forma, mesmo fechando o programa, as informações continuam gravadas.
 
 - Linguagem: **Java**
 - Tipo de aplicação: **linha de comando** (sem interface gráfica)
-- Conceitos de Algoritmos e Lógica de Programação (conforme apostila da Profª Lucília Ribeiro) [file:9]:
+- Conceitos de Algoritmos e Lógica de Programação (conforme apostila da Profª Lucília Ribeiro):
   - Estrutura sequencial: entrada, processamento e saída.
   - Estruturas condicionais: `if`, `else`, `switch`.
   - Estruturas de repetição: `while`.
   - Vetores/listas: uso de `ArrayList` para armazenar registros em memória.
   - Registros: classes `Atividade` e `Idoso` com vários campos (equivalente a “registro”).
   - Modularização: separação em pacotes `modelo`, `repositorio`, `servico`, `menu`.
-  - Arquivos texto: leitura e escrita com `Scanner`, `File` e `Formatter`, como nos exemplos de `clientes.txt`. [file:1][file:3]
+  - Arquivos texto: leitura e escrita com `Scanner`, `File` e `Formatter`, como nos exemplos de `clientes.txt`. 
 
 ---
 
@@ -42,8 +42,8 @@ Dessa forma, mesmo fechando o programa, as informações continuam gravadas.
 ```text
 ConectaIdosos/
  ├─ README.md
- ├─ atividades.csv      (criado/atualizado automaticamente pelo sistema)
- ├─ idosos.csv          (criado/atualizado automaticamente pelo sistema)
+ ├─ atividades.csv      
+ ├─ idosos.csv          
  └─ src/
      └─ conectaidosos/
          ├─ Main.java
