@@ -143,8 +143,3 @@ Os arquivos `atividades.csv` e `idosos.csv` serão criados automaticamente na pa
 
 ---
 
-## Observações
-
-- Não utilize `;` (ponto e vírgula) dentro de textos de título, descrição, nome etc., pois o formato CSV usa `;` como separador de campos.
-- Se os arquivos `atividades.csv` ou `idosos.csv` forem apagados, o sistema continua funcionando, mas os dados anteriores são perdidos.
-- O código foi escrito em estilo simples, adequado para 1º semestre, focando em lógica, estruturas básicas e uso de arquivos texto.ecutar) costuma dar mais erro em laboratório e o que você faria se o comando `java conectaidosos.Main` não rodasse de primeira?
